@@ -39,7 +39,7 @@
 
 /* 表单 */
 .pp .pp-form{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 18px 14px;box-shadow:0 1px 2px rgba(42,16,14,.04),0 10px 28px rgba(42,16,14,.06)}
-.pp .pp-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px 16px;align-items:end}
+.pp .pp-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px 16px;align-items:start}
 .pp .pp-f{display:flex;flex-direction:column;gap:6px;min-width:0}
 .pp .pp-f[hidden]{display:none}
 .pp .pp-lunar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;grid-column:span 2}
@@ -63,6 +63,7 @@
 .pp .pp-line:hover{background:#FBF3E0}
 .pp .pp-ghost{background:transparent;color:var(--mute);border-color:var(--line)}
 .pp .pp-ghost:hover{color:var(--ink);border-color:var(--line-dk)}
+.pp .pp-hint{font-size:12px;color:var(--gold-dk);line-height:1.4}
 .pp .pp-msg{flex-basis:100%;margin:0;font-size:13.5px;color:var(--ji);min-height:0}
 .pp .pp-msg:empty{display:none}
 
@@ -456,6 +457,14 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
     },
     {
       "@type": "Question",
+      "name": "晚上 11 点后出生，日期怎么填？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "填第二天。中国历法以子时换日，晚上 11 点就进入第二天的子时。例如 12 月 9 日晚上 11 点半出生，就填 12 月 10 日、子时。"
+      }
+    },
+    {
+      "@type": "Question",
       "name": "公历和农历要选哪一个？",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -572,6 +581,7 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
         <div class="pp-f wide">
           <label class="pp-lb" for="ppTime">出生时辰</label>
           <select class="pp-in" id="ppTime"><option value="0">子时 23:00–00:59</option><option value="1">丑时 01:00–02:59</option><option value="2" selected>寅时 03:00–04:59</option><option value="3">卯时 05:00–06:59</option><option value="4">辰时 07:00–08:59</option><option value="5">巳时 09:00–10:59</option><option value="6">午时 11:00–12:59</option><option value="7">未时 13:00–14:59</option><option value="8">申时 15:00–16:59</option><option value="9">酉时 17:00–18:59</option><option value="10">戌时 19:00–20:59</option><option value="11">亥时 21:00–22:59</option></select>
+          <small class="pp-hint">晚上 11 点后出生，日期请填第二天</small>
         </div>
       </div>
       <div class="pp-actions">
@@ -660,6 +670,8 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
       <p>出生日期（公历或农历）、出生时辰、性别，三样就够。时辰最要紧：差一个时辰，命宫就换一个位置，整张盘跟着变。</p>
       <h3>不知道准确的出生时间怎么办？</h3>
       <p>先问家人，或找出生证明、医院记录。真的查不到，可以把可能的几个时辰都排出来对照着看。</p>
+      <h3>晚上 11 点后出生，日期怎么填？</h3>
+      <p>填第二天。中国历法以子时换日，晚上 11 点就进入第二天的子时。例如 12 月 9 日晚上 11 点半出生，就填 12 月 10 日、子时。</p>
       <h3>公历和农历要选哪一个？</h3>
       <p>手上是公历生日就选公历，工具会自动换成农历（支持 1900 到 2049 年）；只记得农历生日，就选农历，直接选年干、生肖、月份和日子。</p>
       <h3>闰月出生，怎么排盘？</h3>

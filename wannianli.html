@@ -336,7 +336,7 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
     "年柱、月柱、日柱干支与五行",
     "纳音五行",
     "节气与交节时刻提醒",
-    "当天十二时辰（含早子、晚子）干支",
+    "当天十二时辰干支（子时从前一天 23:00 起）",
     "月历一览：农历日、节气、传统节日、日干支",
     "1900–2100 年"
   ],
@@ -425,10 +425,10 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
     },
     {
       "@type": "Question",
-      "name": "晚上 11 点以后，时辰怎么算？",
+      "name": "晚上 11 点以后出生，算哪一天？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "23:00 以后属子时。时辰表把子时分成「早子时」（00:00–00:59）和「晚子时」（23:00–23:59）；晚子时的干支，按第二天的日干推算。日柱要不要跟着算第二天，各派做法不同。"
+        "text": "算第二天。中国历法以子时换日，晚上 11 点就进入第二天的子时，日柱、时柱都按第二天算，不分早子、晚子。例如 12 月 9 日晚上 11 点半出生，要查 12 月 10 日的子时。"
       }
     }
   ]
@@ -507,7 +507,7 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
         <div class="wl-pillars" id="wlPillars"></div>
         <div class="wl-key"><span><i class="wl-wx b-mu">木</i></span><span><i class="wl-wx b-huo">火</i></span><span><i class="wl-wx b-tu">土</i></span><span><i class="wl-wx b-jin">金</i></span><span><i class="wl-wx b-shui">水</i></span><span>干支下方是它的五行</span></div>
         <ul class="wl-notes" id="wlNotes"></ul>
-        <h3 class="wl-sub">十二时辰干支<small>按这一天的日干推算</small></h3>
+        <h3 class="wl-sub">十二时辰干支<small>子时从前一天晚上 11 点开始</small></h3>
         <div class="wl-hours" id="wlHours"></div>
         <div class="wl-acts">
           <a class="wl-btn solid" id="wlPaipan" href="ziwei-paipan.html">用这一天排紫微盘</a>
@@ -542,7 +542,7 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
       <li><b>选日子</b>：在「公历日期」选一天，或直接点月历上的日子；按「前一天／后一天」逐日看，按「今天」回到今天。</li>
       <li><b>农历查公历</b>：切换到「农历查公历」，选农历年、月（闰月也在里面）、日，会自动换算成公历。</li>
       <li><b>看干支五行</b>：中间三格是年柱、月柱、日柱，每个字下面标着五行，最下面是纳音。</li>
-      <li><b>看时辰</b>：「十二时辰干支」列出这一天每个时辰的干支，子时分早子、晚子。</li>
+      <li><b>看时辰</b>：「十二时辰干支」列出这一天每个时辰的干支。子时从前一天晚上 11 点开始，晚上 11 点后出生的，要查第二天。</li>
       <li><b>拿去排盘</b>：按「用这一天排紫微盘」，会带着这个日期打开紫微斗数排盘。</li>
     </ol>
 
@@ -563,8 +563,8 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
       <p>选「农历查公历」，有闰月的年份，月份选单里会多一个「闰X月」，选了就会换算成公历。紫微斗数排盘时，闰月当作本月来排，例如闰七月就按七月排。</p>
       <h3>节气时间是用哪里的时间？</h3>
       <p>用 UTC+8，也就是北京时间，和马来西亚现在用的时间相同。</p>
-      <h3>晚上 11 点以后，时辰怎么算？</h3>
-      <p>23:00 以后属子时。时辰表把子时分成「早子时」（00:00–00:59）和「晚子时」（23:00–23:59）；晚子时的干支，按第二天的日干推算。日柱要不要跟着算第二天，各派做法不同。</p>
+      <h3>晚上 11 点以后出生，算哪一天？</h3>
+      <p>算第二天。中国历法以子时换日，晚上 11 点就进入第二天的子时，日柱、时柱都按第二天算，不分早子、晚子。例如 12 月 9 日晚上 11 点半出生，要查 12 月 10 日的子时。</p>
     </div>
     <div class="sec-cta">
       <p>要挑结婚、入伙、开张的好日子？</p>
@@ -591,6 +591,24 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
   const cls = c => WX_CLS[wx(c)] || '';
   const colorGz = gz => [...gz].map(c => `<span class="c-${cls(c)}">${c}</span>`).join('');
   const lunarMonthName = m => (m < 0 ? '闰' : '') + MNAME[Math.abs(m) - 1] + '月';
+  const JQ_KEY = { DONG_ZHI: '冬至', XIAO_HAN: '小寒', DA_HAN: '大寒', LI_CHUN: '立春', YU_SHUI: '雨水', JING_ZHE: '惊蛰' };
+  // 中国历法晚上 11 点换日：交节气时刻在 23:00 以后的，算在第二天
+  const jqCache = {};
+  function jqOf(s) {
+    const key = s.getYear() + '-' + s.getMonth();
+    if (!jqCache[key]) {
+      const out = {};
+      [S.fromYmd(s.getYear(), s.getMonth(), 1), S.fromYmd(s.getYear(), s.getMonth(), 28)].forEach(s0 => {
+        const t = s0.getLunar().getJieQiTable();
+        for (const k in t) {
+          const at = t[k], late = at.getHour() >= 23, day = late ? at.next(1) : at;
+          out[ymd(day)] = { n: JQ_KEY[k] || k, hm: at.toYmdHms().slice(11, 16), late };
+        }
+      });
+      jqCache[key] = out;
+    }
+    return jqCache[key][ymd(s)] || null;
+  }
   function track(n) { try { if (window.gtag) window.gtag('event', n); } catch (_) {} }
   function inRange(y, m, d) {
     const v = y * 10000 + m * 100 + d;
@@ -616,23 +634,27 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
     const lm = l.getMonth();
     $('wlLunar').innerHTML = `<b>农历${lunarMonthName(lm)}${l.getDayInChinese()}</b><span>${l.getYearInGanZhi()}年 · 肖${l.getYearShengXiao()}${LY.fromYear(l.getYear()).getMonth(lm).getDayCount() === 30 ? ' · 大月' : ' · 小月'}</span>`;
 
-    const yGz = l.getYearInGanZhiByLiChun(), mGz = l.getMonthInGanZhi(), dGz = l.getDayInGanZhi();
+    const prevDay = s.next(-1);
+    const a = S.fromYmdHms(prevDay.getYear(), prevDay.getMonth(), prevDay.getDay(), 23, 0, 0).getLunar();
+    const b = S.fromYmdHms(y, m, d, 22, 59, 59).getLunar();
+    const yGz = b.getYearInGanZhiExact(), mGz = b.getMonthInGanZhiExact(), dGz = l.getDayInGanZhi();
     $('wlPillars').innerHTML = pillar('年柱', yGz) + pillar('月柱', mGz) + pillar('日柱', dGz);
 
     let tags = '';
-    const jq = l.getJieQi();
+    const jqInfo = jqOf(s), jq = jqInfo ? jqInfo.n : '';
     if (jq) tags += `<span class="wl-tag jq">${jq}</span>`;
     l.getFestivals().forEach(f => { tags += `<span class="wl-tag fe">${f}</span>`; });
     $('wlTags').innerHTML = tags;
 
     const notes = [];
     // 交节：这一天之内月柱（或年柱）换了
-    const a = S.fromYmdHms(y, m, d, 0, 0, 0).getLunar(), b = S.fromYmdHms(y, m, d, 23, 59, 59).getLunar();
     const am = a.getMonthInGanZhiExact(), bm = b.getMonthInGanZhiExact();
     if (am !== bm) {
-      const t = l.getCurrentJieQi(); const hm = t ? t.getSolar().toYmdHms().slice(11, 16) : '';
+      const t = b.getPrevJie(false);
+      const ts = t.getSolar().toYmdHms(), hm = ts.slice(11, 16);
+      const when = ts.slice(0, 10) === ymd(s) ? `今天 <b>${hm}</b>` : `前一天晚上 <b>${hm}</b>`;
       const ay = a.getYearInGanZhiExact(), by = b.getYearInGanZhiExact();
-      notes.push(`<li class="warn">今天 <b>${hm}</b> 交「${t ? t.getName() : ''}」：这个时刻以前出生，月柱是 <b>${am}</b>；以后是 <b>${bm}</b>${ay !== by ? `，年柱也从 <b>${ay}</b> 换成 <b>${by}</b>` : ''}。上面显示的是交节以后的干支。</li>`);
+      notes.push(`<li class="warn">${when} 交「${t.getName()}」：这个时刻以前出生，月柱是 <b>${am}</b>；以后是 <b>${bm}</b>${ay !== by ? `，年柱也从 <b>${ay}</b> 换成 <b>${by}</b>` : ''}。上面显示的是交节以后的干支。</li>`);
     }
     if (lm < 0) {
       const mn = MNAME[-lm - 1];
@@ -645,20 +667,20 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
         : `<li>农历已经过年，是 <b>${ly}</b>；但还没到立春，干支年仍是 <b>${yGz}</b>。<b>紫微斗数排盘看农历年。</b></li>`);
     }
     if (!jq) {
-      const p = l.getPrevJieQi(true), n = l.getNextJieQi(true);
+      const p = b.getPrevJieQi(false), n = b.getNextJieQi(false);
       const ps = p.getSolar(), ns = n.getSolar();
-      notes.push(`<li>节气：上一个 <b>${p.getName()}</b>（${ps.getMonth()}月${ps.getDay()}日）· 下一个 <b>${n.getName()}</b>（${ns.getMonth()}月${ns.getDay()}日 ${ns.toYmdHms().slice(11, 16)}）</li>`);
-    } else {
-      const t = l.getCurrentJieQi();
-      if (t && am === bm) notes.push(`<li>今天是 <b>${jq}</b>，交节气时刻 ${t.getSolar().toYmdHms().slice(11, 16)}。</li>`);
+      notes.push(`<li>节气：上一个 <b>${p.getName()}</b>（${ps.getMonth()}月${ps.getDay()}日 ${ps.toYmdHms().slice(11, 16)}）· 下一个 <b>${n.getName()}</b>（${ns.getMonth()}月${ns.getDay()}日 ${ns.toYmdHms().slice(11, 16)}${ns.getHour() >= 23 ? '，算第二天' : ''}）</li>`);
+    } else if (am === bm) {
+      notes.push(`<li>今天是 <b>${jq}</b>，交节气时刻：${jqInfo.late ? '前一天晚上 ' : ''}${jqInfo.hm}。</li>`);
     }
     $('wlNotes').innerHTML = notes.join('');
 
-    const times = l.getTimes();
-    $('wlHours').innerHTML = times.map((t, i) => {
+    // 中国历法晚上 11 点就是第二天：这一天的子时从前一天 23:00 开始，共十二个时辰
+    const times = l.getTimes().slice(0, 12);
+    $('wlHours').innerHTML = times.map(t => {
       const z = t.getZhi();
-      const name = z === '子' ? (i === 0 ? '早子时' : '晚子时') : z + '时';
-      return `<div class="wl-hr"><span class="n">${name}</span><span class="t">${t.getMinHm()}–${t.getMaxHm()}</span><span class="g">${colorGz(t.getGanZhi())}</span></div>`;
+      const range = z === '子' ? '23:00–00:59' : `${t.getMinHm()}–${t.getMaxHm()}`;
+      return `<div class="wl-hr"><span class="n">${z}时</span><span class="t">${range}</span><span class="g">${colorGz(t.getGanZhi())}</span></div>`;
     }).join('');
 
     $('wlPaipan').href = `ziwei-paipan.html?date=${ymd(s)}`;
@@ -679,7 +701,7 @@ section .tool-crumbs{max-width:none;margin:0 0 14px}
     for (let d = 1; d <= days; d++) {
       if (!inRange(y, m, d)) { h += '<div class="wl-blank"></div>'; continue; }
       const s = S.fromYmd(y, m, d), l = s.getLunar(), key = ymd(s), wk = s.getWeek();
-      const jq = l.getJieQi(), fe = l.getFestivals()[0];
+      const jqi = jqOf(s), jq = jqi ? jqi.n : '', fe = l.getFestivals()[0];
       let sub, sc = '';
       if (jq) { sub = jq; sc = ' jq'; }
       else if (fe) { sub = (fe.length === 3 && fe.endsWith('节')) ? fe.slice(0, 2) : fe.slice(0, 3); sc = ' fe'; }
