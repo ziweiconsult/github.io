@@ -17,7 +17,7 @@
 
   /* 文字 */
   --ink:#1E180E;
-  --ink-2:#2B2317;
+  --ink-2:#241C11;
   --muted:#5B5139;
 
   /* 品牌色：深褐 + 金（与罗盘头图同一套） */
@@ -34,7 +34,8 @@
 
   --line:rgba(176,138,62,.32);
   --line-soft:rgba(176,138,62,.16);
-  --shadow:0 1px 2px rgba(43,37,25,.04),0 16px 34px -22px rgba(122,42,32,.35);
+  --shadow:0 1px 0 rgba(255,255,255,.9) inset,0 1px 2px rgba(42,16,14,.07),0 6px 14px -6px rgba(42,16,14,.12),0 22px 40px -22px rgba(122,42,32,.42);
+  --shadow-up:0 1px 0 rgba(255,255,255,.9) inset,0 2px 4px rgba(42,16,14,.08),0 12px 22px -8px rgba(42,16,14,.16),0 30px 50px -24px rgba(122,42,32,.5);
   --foil:linear-gradient(100deg,#9C7630 0%,#D9B978 22%,#F6E3AE 45%,#D9B978 62%,#A8802F 100%);
   --narrow:760px;
 
@@ -63,7 +64,7 @@ p{margin:0 0 16px}
 /* ── 顶栏 ─────────────────────────────────────────── */
 .bar{
   position:sticky;top:0;z-index:50;
-  background:rgba(245,239,225,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  background:rgba(255,253,248,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
   border-bottom:1px solid var(--line-soft);
 }
 .bar .wrap{display:flex;align-items:center;gap:12px;height:64px}
@@ -653,3 +654,16 @@ footer.foot{border-top:3px solid transparent;border-image:var(--foil) 1}
   .hero-band:not(.slim) .tag{padding:8px 14px}
 }
 @media (prefers-reduced-motion:reduce){.hp-s,.hp-p,.hp-e,.hp-tools a{transition:none}.hp-s:hover{transform:none}}
+
+/* ── 2026-12 立体感 + 字加深 ─────────────────────────── */
+/* 顶部导航：浮在内容上方 */
+.bar{border-bottom:1px solid rgba(176,138,62,.28);box-shadow:0 4px 18px -8px rgba(42,16,14,.22)}
+/* 卡片：金色细边 + 顶部一道高光，可点的卡片滑过时浮起 */
+.card,.gal figure,.steps,.zl-card,.hp-s,.hp-p,.hp-e,.hp-tools a,.sec-cta,.contact a,.facts{border-color:rgba(176,138,62,.38)}
+.hp-p,.hp-e,.zl-card,.hp-tools a,.contact a{transition:transform .22s,box-shadow .22s,border-color .22s}
+.hp-s:hover,.hp-p:hover,.hp-e:hover,.zl-card:hover,.hp-tools a:hover,.contact a:hover{transform:translateY(-3px);box-shadow:var(--shadow-up);border-color:#C9A45A}
+.hp-p img{box-shadow:0 0 0 3px #fff,0 0 0 4.5px #D2B577,0 6px 14px -4px rgba(42,16,14,.35)}
+/* 卡片里的说明文字：加深、略粗 */
+.card p,.gal .d,.steps p,.zl-card .s,.hp-s p,.hp-p .d,.hp-e .d,.hp-tools span,.hp-name p:not(.big),.sec-cta p{color:var(--ink);font-weight:500}
+.hp-p .r,.zl-card .d{font-weight:700}
+@media (prefers-reduced-motion:reduce){.hp-s:hover,.hp-p:hover,.hp-e:hover,.zl-card:hover,.hp-tools a:hover,.contact a:hover{transform:none}}
