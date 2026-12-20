@@ -224,7 +224,7 @@ a.card p{margin-bottom:18px}
 @media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);gap:14px}}
 @media(max-width:560px){.gal{grid-template-columns:1fr;grid-auto-rows:auto}}
 .gal figure{margin:0;overflow:hidden;display:flex;flex-direction:column}
-.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--tint);flex:0 0 auto}
+.gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--tint);flex:0 0 auto}
 .gal figcaption{padding:18px 20px 22px;flex:1 1 auto}
 .gal .en2{display:block;font-weight:700;font-size:11px;letter-spacing:.18em;color:var(--gold-dk);text-transform:uppercase;margin-bottom:6px}
 .gal .t{display:block;font-family:var(--serif);font-weight:700;font-size:18px;color:var(--zi-deep);letter-spacing:.06em;margin:0 0 6px}
@@ -551,3 +551,21 @@ section.intro{padding:56px 0}
   .author{gap:14px}
 }
 @media (prefers-reduced-motion:reduce){.zl-card{transition:none}.zl-card:hover{transform:none}}
+
+/* ── 2026-12 调整 ───────────────────────────────────────── */
+/* 中文页：拿掉区块编号圈与英文小标，画面更干净 */
+html[lang^="zh"] .head .idx,
+html[lang^="zh"] .head .en,
+html[lang^="zh"] .gal .en2{display:none}
+html[lang^="zh"] .head{gap:0}
+
+/* 手机：固定在底部的 WhatsApp 按钮（由 site.js 加入） */
+.wa-float{display:none}
+@media(max-width:760px){
+  .wa-float{display:flex;align-items:center;justify-content:center;gap:8px;position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;
+    height:50px;border-radius:999px;background:var(--gold);color:var(--zi-deep);font-weight:700;font-size:16px;letter-spacing:.06em;text-decoration:none;
+    box-shadow:0 6px 18px rgba(42,16,14,.28);transition:opacity .25s,transform .25s}
+  .wa-float svg{width:20px;height:20px;flex:none}
+  .wa-float.hide{opacity:0;transform:translateY(16px);pointer-events:none}
+  body{padding-bottom:76px}
+}

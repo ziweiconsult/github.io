@@ -1,5 +1,25 @@
 /* 安猷 A&U — 全站共用脚本 */
 
+/* 0. 手机底部固定 WhatsApp 按钮（页面已有大按钮在画面内时自动隐藏） */
+(function(){
+  if(document.querySelector('.wa-float')) return;
+  var zh=(document.documentElement.lang||'').indexOf('zh')===0;
+  var a=document.createElement('a');
+  a.className='wa-float';
+  a.href='https://wa.me/60165786785?text='+encodeURIComponent(zh?'你好，我想预约咨询。':'Hi, I would like to make an enquiry.');
+  a.setAttribute('aria-label',zh?'WhatsApp 预约咨询':'WhatsApp enquiry');
+  a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>'+(zh?'WhatsApp 预约咨询':'WhatsApp us')+'</span>';
+  document.body.appendChild(a);
+  if('IntersectionObserver' in window){
+    var seen=new Set();
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+      a.classList.toggle('hide', seen.size>0);
+    });
+    document.querySelectorAll('.hero-band .btn.solid, #contact, .foot').forEach(function(el){io.observe(el);});
+  }
+})();
+
 /* 1. 进场动画 */
 (function(){
   var els=document.querySelectorAll('.reveal');
