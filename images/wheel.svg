@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="-500 -500 1000 1000"><defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8F6A26"/><stop offset=".35" stop-color="#C9A45A"/>
+    <stop offset=".55" stop-color="#E3C88A"/><stop offset=".75" stop-color="#B8903F"/><stop offset="1" stop-color="#7D5D22"/>
+  </linearGradient>
+  <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#B08A3E" stop-opacity="0"/><stop offset=".2" stop-color="#B08A3E"/>
+    <stop offset=".5" stop-color="#E0C27E"/><stop offset=".8" stop-color="#B08A3E"/><stop offset="1" stop-color="#B08A3E" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#FFF8E8" stop-opacity=".55"/><stop offset="1" stop-color="#FFF8E8" stop-opacity="0"/>
+  </radialGradient>
+</defs><circle r="492" fill="none" stroke="#9C7630" stroke-width="5.0"/>
+<circle r="482" fill="none" stroke="#9C7630" stroke-width="1.4"/>
+<circle r="404" fill="none" stroke="#9C7630" stroke-width="1.4"/>
+<circle r="394" fill="none" stroke="#9C7630" stroke-width="3.2"/>
+<circle r="290" fill="none" stroke="#9C7630" stroke-width="1.4"/>
+<circle r="232" fill="none" stroke="#9C7630" stroke-width="3.0"/>
+<circle r="222" fill="none" stroke="#9C7630" stroke-width="1.2"/>
+<circle r="120" fill="none" stroke="#9C7630" stroke-width="1.4"/>
+<line x1="104.6" y1="-390.2" x2="124.8" y2="-465.6" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="75.1" y1="-280.1" x2="102.0" y2="-380.6" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M67.6 -261.1 L76.6 -252.1 L67.6 -243.1 L58.6 -252.1 Z" fill="#9C7630"/>
+<line x1="285.7" y1="-285.7" x2="340.8" y2="-340.8" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="205.1" y1="-205.1" x2="278.6" y2="-278.6" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M184.6 -193.6 L193.6 -184.6 L184.6 -175.6 L175.6 -184.6 Z" fill="#9C7630"/>
+<line x1="390.2" y1="-104.6" x2="465.6" y2="-124.8" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="280.1" y1="-75.1" x2="380.6" y2="-102.0" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M252.1 -76.6 L261.1 -67.6 L252.1 -58.6 L243.1 -67.6 Z" fill="#9C7630"/>
+<line x1="390.2" y1="104.6" x2="465.6" y2="124.8" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="280.1" y1="75.1" x2="380.6" y2="102.0" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M252.1 58.6 L261.1 67.6 L252.1 76.6 L243.1 67.6 Z" fill="#9C7630"/>
+<line x1="285.7" y1="285.7" x2="340.8" y2="340.8" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="205.1" y1="205.1" x2="278.6" y2="278.6" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M184.6 175.6 L193.6 184.6 L184.6 193.6 L175.6 184.6 Z" fill="#9C7630"/>
+<line x1="104.6" y1="390.2" x2="124.8" y2="465.6" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="75.1" y1="280.1" x2="102.0" y2="380.6" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M67.6 243.1 L76.6 252.1 L67.6 261.1 L58.6 252.1 Z" fill="#9C7630"/>
+<line x1="-104.6" y1="390.2" x2="-124.8" y2="465.6" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="-75.1" y1="280.1" x2="-102.0" y2="380.6" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M-67.6 243.1 L-58.6 252.1 L-67.6 261.1 L-76.6 252.1 Z" fill="#9C7630"/>
+<line x1="-285.7" y1="285.7" x2="-340.8" y2="340.8" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="-205.1" y1="205.1" x2="-278.6" y2="278.6" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M-184.6 175.6 L-175.6 184.6 L-184.6 193.6 L-193.6 184.6 Z" fill="#9C7630"/>
+<line x1="-390.2" y1="104.6" x2="-465.6" y2="124.8" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="-280.1" y1="75.1" x2="-380.6" y2="102.0" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M-252.1 58.6 L-243.1 67.6 L-252.1 76.6 L-261.1 67.6 Z" fill="#9C7630"/>
+<line x1="-390.2" y1="-104.6" x2="-465.6" y2="-124.8" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="-280.1" y1="-75.1" x2="-380.6" y2="-102.0" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M-252.1 -76.6 L-243.1 -67.6 L-252.1 -58.6 L-261.1 -67.6 Z" fill="#9C7630"/>
+<line x1="-285.7" y1="-285.7" x2="-340.8" y2="-340.8" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="-205.1" y1="-205.1" x2="-278.6" y2="-278.6" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M-184.6 -193.6 L-175.6 -184.6 L-184.6 -175.6 L-193.6 -184.6 Z" fill="#9C7630"/>
+<line x1="-104.6" y1="-390.2" x2="-124.8" y2="-465.6" stroke="#9C7630" stroke-width="1.3"/>
+<line x1="-75.1" y1="-280.1" x2="-102.0" y2="-380.6" stroke="#9C7630" stroke-width="1.3"/>
+<path d="M-67.6 -261.1 L-58.6 -252.1 L-67.6 -243.1 L-76.6 -252.1 Z" fill="#9C7630"/>
+<line x1="0.0" y1="-232.0" x2="0.0" y2="-246.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="24.3" y1="-230.7" x2="25.7" y2="-244.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="48.2" y1="-226.9" x2="51.1" y2="-240.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="71.7" y1="-220.6" x2="76.0" y2="-234.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="94.4" y1="-211.9" x2="100.1" y2="-224.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="116.0" y1="-200.9" x2="123.0" y2="-213.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="136.4" y1="-187.7" x2="144.6" y2="-199.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="155.2" y1="-172.4" x2="164.6" y2="-182.8" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="172.4" y1="-155.2" x2="182.8" y2="-164.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="187.7" y1="-136.4" x2="199.0" y2="-144.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="200.9" y1="-116.0" x2="213.0" y2="-123.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="211.9" y1="-94.4" x2="224.7" y2="-100.1" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="220.6" y1="-71.7" x2="234.0" y2="-76.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="226.9" y1="-48.2" x2="240.6" y2="-51.1" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="230.7" y1="-24.3" x2="244.7" y2="-25.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="232.0" y1="0.0" x2="246.0" y2="0.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="230.7" y1="24.3" x2="244.7" y2="25.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="226.9" y1="48.2" x2="240.6" y2="51.1" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="220.6" y1="71.7" x2="234.0" y2="76.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="211.9" y1="94.4" x2="224.7" y2="100.1" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="200.9" y1="116.0" x2="213.0" y2="123.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="187.7" y1="136.4" x2="199.0" y2="144.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="172.4" y1="155.2" x2="182.8" y2="164.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="155.2" y1="172.4" x2="164.6" y2="182.8" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="136.4" y1="187.7" x2="144.6" y2="199.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="116.0" y1="200.9" x2="123.0" y2="213.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="94.4" y1="211.9" x2="100.1" y2="224.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="71.7" y1="220.6" x2="76.0" y2="234.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="48.2" y1="226.9" x2="51.1" y2="240.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="24.3" y1="230.7" x2="25.7" y2="244.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="0.0" y1="232.0" x2="0.0" y2="246.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-24.3" y1="230.7" x2="-25.7" y2="244.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-48.2" y1="226.9" x2="-51.1" y2="240.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-71.7" y1="220.6" x2="-76.0" y2="234.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-94.4" y1="211.9" x2="-100.1" y2="224.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-116.0" y1="200.9" x2="-123.0" y2="213.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-136.4" y1="187.7" x2="-144.6" y2="199.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-155.2" y1="172.4" x2="-164.6" y2="182.8" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-172.4" y1="155.2" x2="-182.8" y2="164.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-187.7" y1="136.4" x2="-199.0" y2="144.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-200.9" y1="116.0" x2="-213.0" y2="123.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-211.9" y1="94.4" x2="-224.7" y2="100.1" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-220.6" y1="71.7" x2="-234.0" y2="76.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-226.9" y1="48.2" x2="-240.6" y2="51.1" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-230.7" y1="24.3" x2="-244.7" y2="25.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-232.0" y1="0.0" x2="-246.0" y2="0.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-230.7" y1="-24.3" x2="-244.7" y2="-25.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-226.9" y1="-48.2" x2="-240.6" y2="-51.1" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-220.6" y1="-71.7" x2="-234.0" y2="-76.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-211.9" y1="-94.4" x2="-224.7" y2="-100.1" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-200.9" y1="-116.0" x2="-213.0" y2="-123.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-187.7" y1="-136.4" x2="-199.0" y2="-144.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-172.4" y1="-155.2" x2="-182.8" y2="-164.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-155.2" y1="-172.4" x2="-164.6" y2="-182.8" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-136.4" y1="-187.7" x2="-144.6" y2="-199.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-116.0" y1="-200.9" x2="-123.0" y2="-213.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-94.4" y1="-211.9" x2="-100.1" y2="-224.7" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-71.7" y1="-220.6" x2="-76.0" y2="-234.0" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-48.2" y1="-226.9" x2="-51.1" y2="-240.6" stroke="#9C7630" stroke-width="1.0"/>
+<line x1="-24.3" y1="-230.7" x2="-25.7" y2="-244.7" stroke="#9C7630" stroke-width="1.0"/>
+<text x="0.0" y="443.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">子</text>
+<text x="-221.5" y="383.6" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">丑</text>
+<text x="-383.6" y="221.5" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">寅</text>
+<text x="-443.0" y="0.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">卯</text>
+<text x="-383.6" y="-221.5" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">辰</text>
+<text x="-221.5" y="-383.6" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">巳</text>
+<text x="-0.0" y="-443.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">午</text>
+<text x="221.5" y="-383.6" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">未</text>
+<text x="383.6" y="-221.5" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">申</text>
+<text x="443.0" y="-0.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">酉</text>
+<text x="383.6" y="221.5" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">戌</text>
+<text x="221.5" y="383.6" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="46" fill="#8A6526">亥</text>
+<text x="0.0" y="-342.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">命</text>
+<text x="-171.0" y="-296.2" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">兄</text>
+<text x="-296.2" y="-171.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">夫</text>
+<text x="-342.0" y="-0.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">子</text>
+<text x="-296.2" y="171.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">财</text>
+<text x="-171.0" y="296.2" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">疾</text>
+<text x="-0.0" y="342.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">迁</text>
+<text x="171.0" y="296.2" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">友</text>
+<text x="296.2" y="171.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">官</text>
+<text x="342.0" y="0.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">田</text>
+<text x="296.2" y="-171.0" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">福</text>
+<text x="171.0" y="-296.2" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="62" fill="#8A6526">父</text>
+<text x="56.6" y="-56.6" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="40" fill="#8A6526">禄</text>
+<text x="56.6" y="56.6" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="40" fill="#8A6526">权</text>
+<text x="-56.6" y="56.6" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="40" fill="#8A6526">科</text>
+<text x="-56.6" y="-56.6" font-family="Noto Serif SC,Noto Serif CJK SC,serif" font-weight="700" text-anchor="middle" dominant-baseline="central" font-size="40" fill="#8A6526">忌</text>
+<circle r="34" fill="none" stroke="#9C7630" stroke-width="1.4"/><circle r="8" fill="#9C7630"/></svg>
