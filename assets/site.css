@@ -667,3 +667,25 @@ footer.foot{border-top:3px solid transparent;border-image:var(--foil) 1}
 .card p,.gal .d,.steps p,.zl-card .s,.hp-s p,.hp-p .d,.hp-e .d,.hp-tools span,.hp-name p:not(.big),.sec-cta p{color:var(--ink);font-weight:500}
 .hp-p .r,.zl-card .d{font-weight:700}
 @media (prefers-reduced-motion:reduce){.hp-s:hover,.hp-p:hover,.hp-e:hover,.zl-card:hover,.hp-tools a:hover,.contact a:hover{transform:none}}
+
+/* ── 2026-12 首页轻动态（只在首页大头图与「我们的服务」）──────── */
+/* 1. 头图罗盘：极慢地推近并微微转动（约 60 秒一个来回） */
+.hero-band:not(.slim){overflow:hidden}
+.hero-band:not(.slim) .bg{transform:scale(1.12) rotate(-1.5deg);animation:hb-turn 60s ease-in-out infinite alternate;will-change:transform}
+@keyframes hb-turn{to{transform:scale(1.18) rotate(1.5deg)}}
+/* 2. 烫金店名：打开页面时扫过一道光 */
+.hero-band:not(.slim) .zh{background-image:linear-gradient(105deg,transparent 36%,rgba(255,252,240,.55) 44%,#FFFFFF 50%,rgba(255,252,240,.55) 56%,transparent 64%),linear-gradient(180deg,#FFF1C9 0%,#F2D48E 38%,#C99A45 70%,#F0D38E 100%);
+  background-size:260% 100%,100% 100%;background-repeat:no-repeat;background-position:130% 0,0 0;animation:zh-sheen 2.6s ease-in-out .8s 1 both}
+@keyframes zh-sheen{from{background-position:130% 0,0 0}to{background-position:-30% 0,0 0}}
+/* 3. 「我们的服务」后面：十二宫圆盘淡淡转动（约 3 分钟一圈） */
+#services{position:relative;overflow:hidden}
+#services::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;margin:-450px 0 0 -450px;
+  background:url(../images/wheel.svg) center/contain no-repeat;opacity:.07;pointer-events:none;z-index:0;animation:svc-wheel 180s linear infinite}
+#services>.wrap{position:relative;z-index:1}
+@keyframes svc-wheel{to{transform:rotate(360deg)}}
+@media(max-width:760px){#services::before{width:620px;height:620px;margin:-310px 0 0 -310px}}
+/* 手机或电脑开了「减少动态效果」：全部不动 */
+@media (prefers-reduced-motion:reduce){
+  .hero-band:not(.slim) .bg,#services::before{animation:none}
+  .hero-band:not(.slim) .zh{animation:none;background-position:-30% 0,0 0}
+}
