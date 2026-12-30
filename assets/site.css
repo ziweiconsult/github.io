@@ -734,3 +734,18 @@ footer.foot{border-top:3px solid transparent;border-image:var(--foil) 1}
 .bk legend + *{clear:both}
 .bk-f>span{margin-bottom:0}
 @media (max-width:620px){.bk-date.time{grid-template-columns:1fr auto 1fr}}
+
+/* 英文版选单项目较长：中等宽度时收紧 */
+@media(min-width:1001px) and (max-width:1240px){
+  html[lang="en"] .bar nav{gap:15px}
+  html[lang="en"] .bar nav a{font-size:14px}
+  html[lang="en"] .nm-x{display:none}
+}
+
+/* 英文页的弯引号 “ ” ‘ ’ 用西文字体显示，避免中文字体的全角空隙 */
+@font-face{font-family:"AUQuoteSerif";src:local("Georgia"),local("Times New Roman"),local("Noto Serif"),local("DejaVu Serif");unicode-range:U+2018-201D}
+@font-face{font-family:"AUQuoteSans";src:local("Helvetica Neue"),local("Arial"),local("Roboto"),local("Noto Sans"),local("DejaVu Sans");unicode-range:U+2018-201D}
+html[lang="en"]{
+  --serif:"AUQuoteSerif","Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"AUQuoteSans","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
