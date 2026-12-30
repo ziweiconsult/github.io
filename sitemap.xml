@@ -9,67 +9,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my"/>
   </url>
   <url>
-    <loc>https://anumetaphysics.com.my/index_en.html</loc>
+    <loc>https://anumetaphysics.com.my/about_cn.html</loc>
     <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/index_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/about_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/about_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/about_cn.html"/>
   </url>
   <url>
-    <loc>https://anumetaphysics.com.my/fengshui_cn.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/fengshui_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/fengshui_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/fengshui_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/fengshui_en.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/fengshui_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/fengshui_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/fengshui_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/ziwei_cn.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/ziwei_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/ziwei_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/ziwei_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/ziwei_en.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/ziwei_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/ziwei_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/ziwei_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/courses_cn.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/courses_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/courses_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/courses_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/courses_en.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/courses_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/courses_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/courses_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/faq_cn.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/faq_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/faq_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/faq_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/faq_en.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/faq_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/faq_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/faq_cn.html"/>
+    <loc>https://anumetaphysics.com.my/about_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/about_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/about_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/about_cn.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/articles_cn.html</loc>
@@ -80,183 +31,622 @@
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/articles_en.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/articles_cn.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/articles_en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/articles_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/about_cn.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/about_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/about_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/about_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/about_en.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/about_cn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/about_en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/about_cn.html"/>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-mingli-shenhua.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-zhichang-lvye.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-zeri-shengzi.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/tools_cn.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/ziwei-paipan.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/wannianli.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/fengshui-luopan.html</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://anumetaphysics.com.my/events_cn.html</loc>
-    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/booking_cn.html</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan.html</loc>
+    <loc>https://anumetaphysics.com.my/courses_cn.html</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/courses_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/courses_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/courses_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/courses_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/courses_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/courses_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/courses_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/events_cn.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/events_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/events_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/events_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/events_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/events_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/events_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/events_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/faq_cn.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/faq_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/faq_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/faq_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/faq_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/faq_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/faq_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/faq_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/fengshui-luopan.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/fengshui-luopan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/fengshui-luopan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/fengshui-luopan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/fengshui-luopan_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/fengshui-luopan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/fengshui-luopan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/fengshui-luopan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/fengshui_cn.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/fengshui_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/fengshui_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/fengshui_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/fengshui_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/fengshui_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/fengshui_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/fengshui_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/index_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/index_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/tools_cn.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/tools_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/tools_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/tools_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/tools_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/tools_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/tools_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/tools_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/wannianli.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/wannianli.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/wannianli_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/wannianli.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/wannianli_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/wannianli.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/wannianli_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/wannianli.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-bali-fenshou-mozhou.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-chenggong-kao-nuli-haishi-yun.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-di-yi-jian-fang.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ershi-duo-sui-mimang.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-fangxiang-budui-nuli-baifei.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-fengshui-gaiming.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-fengshui-mixin-ma.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-fengshui-neng-cuicai-ma.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ganqing-xinli-haishi-mingpan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-gongsi-gaige-shiji.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-maifang-kan-fengshui.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ming-de-haohuai-zenme-kan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ming-neng-gai-ma.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-ming-yu-yun-de-fenbie.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-mingli-gei-da-fangxiang.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingli-gei-da-fangxiang.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingli-gei-da-fangxiang_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingli-gei-da-fangxiang.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-mingli-gei-da-fangxiang_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingli-gei-da-fangxiang.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingli-gei-da-fangxiang_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingli-gei-da-fangxiang.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingli-neng-bang-shenme.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-mingli-shenhua.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingli-shenhua.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingli-shenhua_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingli-shenhua.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-mingli-shenhua_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingli-shenhua.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingli-shenhua_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingli-shenhua.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-mingpan-kan-jiankang.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingpan-kan-jiankang.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingpan-kan-jiankang_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingpan-kan-jiankang.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-mingpan-kan-jiankang_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingpan-kan-jiankang.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingpan-kan-jiankang_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingpan-kan-jiankang.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-mingyun-xiehao-de-juben.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingyun-xiehao-de-juben.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingyun-xiehao-de-juben_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingyun-xiehao-de-juben.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-mingyun-xiehao-de-juben_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-mingyun-xiehao-de-juben.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-mingyun-xiehao-de-juben_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-mingyun-xiehao-de-juben.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-nianling-he-zhuangtai.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-nianling-he-zhuangtai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-nianling-he-zhuangtai_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-nianling-he-zhuangtai.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-nianling-he-zhuangtai_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-nianling-he-zhuangtai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-nianling-he-zhuangtai_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-nianling-he-zhuangtai.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-quan-ren-kan-fengshui.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-renshe-haishi-mingpan.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-renshe-haishi-mingpan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-renshe-haishi-mingpan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-renshe-haishi-mingpan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-renshe-haishi-mingpan_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-renshe-haishi-mingpan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-renshe-haishi-mingpan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-renshe-haishi-mingpan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-suanming-neng-suan-jielun-ma.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-suanming-suan-shenme.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-suanming-yuesuan-yuebao.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-suanming-zhun-bu-zhun.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-weishenme-youren-yifan-fengshun.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-xiang-tai-duo-nei-hao.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-xiang-tai-duo-nei-hao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-xiang-tai-duo-nei-hao_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-xiang-tai-duo-nei-hao.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-xiang-tai-duo-nei-hao_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-xiang-tai-duo-nei-hao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-xiang-tai-duo-nei-hao_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-xiang-tai-duo-nei-hao.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-xuanxue-gai-xin-shei.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-xuanxue-gai-xin-shei.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-xuanxue-gai-xin-shei_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-xuanxue-gai-xin-shei.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-xuanxue-gai-xin-shei_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-xuanxue-gai-xin-shei.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-xuanxue-gai-xin-shei_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-xuanxue-gai-xin-shei.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-yi-ming-er-yun-san-fengshui.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-yi-ming-er-yun-san-fengshui.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-yi-ming-er-yun-san-fengshui_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-yi-ming-er-yun-san-fengshui.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-yi-ming-er-yun-san-fengshui_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-yi-ming-er-yun-san-fengshui.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-yi-ming-er-yun-san-fengshui_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-yi-ming-er-yun-san-fengshui.html"/>
   </url>
   <url>
     <loc>https://anumetaphysics.com.my/zhuanlan-yi-zhen-xiu-zhen.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-yi-zhen-xiu-zhen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-yi-zhen-xiu-zhen_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-yi-zhen-xiu-zhen.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-yi-zhen-xiu-zhen_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-yi-zhen-xiu-zhen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-yi-zhen-xiu-zhen_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-yi-zhen-xiu-zhen.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-zeri-shengzi.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-zeri-shengzi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-zeri-shengzi_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-zeri-shengzi.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-zeri-shengzi_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-zeri-shengzi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-zeri-shengzi_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-zeri-shengzi.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-zhichang-lvye.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-zhichang-lvye.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-zhichang-lvye_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-zhichang-lvye.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-zhichang-lvye_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-zhichang-lvye.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-zhichang-lvye_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-zhichang-lvye.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/zhuanlan-zouxia-po-de-shihou.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/ziwei-paipan.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/ziwei-paipan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/ziwei-paipan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/ziwei-paipan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/ziwei-paipan_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/ziwei-paipan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/ziwei-paipan_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/ziwei-paipan.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/ziwei_cn.html</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/ziwei_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/ziwei_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/ziwei_cn.html"/>
+  </url>
+  <url>
+    <loc>https://anumetaphysics.com.my/ziwei_en.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anumetaphysics.com.my/ziwei_cn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anumetaphysics.com.my/ziwei_en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anumetaphysics.com.my/ziwei_cn.html"/>
   </url>
 </urlset>
